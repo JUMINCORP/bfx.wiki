@@ -1,3 +1,5 @@
+From a system with 4 AMD GPUs.
+
 ```
 bfx_devs_GPU_Voltage{ID="0",Name="OCL",miner="test_data",namespace="bfx"} 0
 bfx_devs_Powertune{ID="0",Name="OCL",miner="test_data",namespace="bfx"} 0
