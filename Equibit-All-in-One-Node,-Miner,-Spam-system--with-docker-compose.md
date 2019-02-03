@@ -40,6 +40,8 @@ services:
 
 Save that under docker-compose.yml in a new directory called "cthulhu-welcomes-you".
 
+The miner part works for AMD GPUs, it will need to be edited for nvidia. At the very least you also need to insert your own address in the --generate-to parameter.
+
 You need to be in that directory to issue the docker-compose commands as it will use that as a context.
 
 Sample Commands | Description
