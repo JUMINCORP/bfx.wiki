@@ -1,4 +1,8 @@
-It's possible to make an All-In-One Node+Miner+Spammer system all in one go on Linux with docker-compose. This is my current docker-compose.yml:
+It's possible to make an All-In-One Node+Miner+Spammer system all in one go on Linux with docker-compose. 
+
+Note: This HOWTO assumes you have already created an Equibit address and have an Equibit data directory in /var/lib/equibit
+
+This is my current docker-compose.yml:
 ```
 version: "3"
 services: 
@@ -41,6 +45,8 @@ services:
 Save that under docker-compose.yml in a new directory called "cthulhu-welcomes-you".
 
 The miner part works for AMD GPUs, it will need to be edited for nvidia. At the very least you also need to insert your own address in the --generate-to parameter.
+
+
 
 You need to be in that directory to issue the docker-compose commands as it will use that as a context.
 
